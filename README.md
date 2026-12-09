@@ -1,5 +1,62 @@
 # Movie Search
 
+## Project overview / О проекте
+
+A Python command-line application for searching movies in the Sakila MySQL database and analyzing search history stored in MongoDB.
+
+**Skills demonstrated:** Python modular architecture, parameterized SQL queries, JOINs and views, pagination, MongoDB aggregation pipelines, input validation, exception handling, and interactive terminal UI.
+
+**Tech stack:** Python · MySQL · MongoDB · PyMySQL · PyMongo · Rich · InquirerPy
+
+## Application Demo / Демонстрация приложения
+
+### Main menu / Главное меню
+
+Interactive navigation through search and analytics features.
+
+![Main menu / Главное меню](movie_search_screenshots/1.png)
+
+### Keyword search / Поиск по названию
+
+Partial title search: eight results for the keyword run.
+
+![Keyword search / Поиск по названию](movie_search_screenshots/2.png)
+
+### Genre and year search / Поиск по жанру и годам
+
+Family movies released between 2000 and 2025.
+
+![Genre and year search / Поиск по жанру и годам](movie_search_screenshots/3.png)
+
+### Pagination / Постраничный вывод
+
+Action movies: navigation from results 1–10 to 11–20.
+
+![Pagination / Постраничный вывод](movie_search_screenshots/4.png)
+
+### Popular queries / Популярные запросы
+
+Top five search queries ranked by frequency using MongoDB aggregation.
+
+![Popular queries / Популярные запросы](movie_search_screenshots/5.png)
+
+### Recent unique queries / Последние уникальные запросы
+
+Five recent distinct queries with result counts and timestamps.
+
+![Recent unique queries / Последние уникальные запросы](movie_search_screenshots/6.png)
+
+## Quick start (EN)
+
+1. Install Python 3.9+, MySQL with the Sakila database, and configure access to MongoDB.
+2. Run `python -m pip install -r requirements.txt`.
+3. Copy the two configuration templates to `config_mysql.py` and `config_mongodb.py` and supply your own connection settings. MySQL requires read and view creation/replacement privileges; MongoDB requires collection read/write access.
+4. Run `python main.py`.
+
+Never commit real credentials. Local configuration files are excluded via `.gitignore`.
+
+## Подробная документация (RU)
+
 Консольное приложение для поиска фильмов в базе данных **Sakila (MySQL)**.  
 Информация о выполненных поисковых запросах сохраняется в **MongoDB**.
 
