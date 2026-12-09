@@ -1,0 +1,8 @@
+config_mysql.py
+config_mongodb.py
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
