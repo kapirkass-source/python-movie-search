@@ -1,4 +1,0 @@
-PyMySQL
-pymongo
-rich
-InquirerPy
